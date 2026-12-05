@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gmail Purge Tool</title>
+  <meta name="description" content="Free Windows app to unsubscribe from newsletters and clean up your Gmail inbox.">
+  <link rel="icon" href="icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header>
+    <img src="icon.png" alt="">
+    <h1>Gmail Purge Tool</h1>
+  </header>
+  <p class="lead">A free, open-source Windows app to unsubscribe from newsletters and
+    notifications and clean up your Gmail inbox.</p>
+
+  <a class="button" id="download" href="#">Download for Windows</a>
+  <a class="button secondary" id="source" href="#">Source code on GitHub</a>
+
+  <div class="card">
+    <h2>What it does</h2>
+    <ol>
+      <li><strong>Scans</strong> your Gmail and finds senders whose emails contain an
+        unsubscribe link (newsletters, promotions, notifications).</li>
+      <li><strong>Unsubscribes</strong> you in one click, automatically when the sender supports it.</li>
+      <li><strong>Moves to Trash</strong> all emails from the senders you choose.
+        Trashed emails can be recovered from Gmail for 30 days.</li>
+    </ol>
+  </div>
+
+  <div class="card">
+    <h2>Your data stays with you</h2>
+    <p>The app runs only on your computer and talks directly to Google. There is no
+      server in between and no data is collected by the developer.
+      Read the <a href="privacy.html">privacy policy</a>.</p>
+  </div>
+
+  <div class="card">
+    <h2>How to use it</h2>
+    <ol>
+      <li>Download and run <code>GmailPurgeTool.exe</code>.</li>
+      <li>Click <strong>Add account → Sign in with Google</strong>.</li>
+      <li>If Google says the app is not verified, click
+        <strong>Advanced → Go to Gmail Purge Tool</strong>.</li>
+      <li>Press <strong>Scan</strong>, select the senders and choose
+        <strong>Unsubscribe</strong>, <strong>Delete emails</strong> or both.</li>
+    </ol>
+  </div>
+
+  <footer>
+    <a href="privacy.html">Privacy policy</a> ·
+    <a id="issues" href="#">Contact / report a problem</a> ·
+    MIT License
+  </footer>
+</main>
+<script src="links.js"></script>
+</body>
+</html>

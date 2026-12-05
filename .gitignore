@@ -1,0 +1,16 @@
+# Credenziali e accessi: MAI su GitHub
+app_client.json
+credentials*.json
+token*.json
+client_secret*.json
+
+# Build
+dist/
+build/
+*.spec
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy – Gmail Purge Tool</title>
+  <link rel="icon" href="icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header>
+    <img src="icon.png" alt="">
+    <h1>Privacy Policy</h1>
+  </header>
+  <p class="lead">Gmail Purge Tool · Last updated: December 5, 2026</p>
+
+  <p>Gmail Purge Tool ("the app") is a free, open-source desktop application for Windows.
+    This policy explains what data the app accesses and how it is used.</p>
+
+  <h2>Summary</h2>
+  <ul>
+    <li>The app runs entirely on your computer.</li>
+    <li>The developer does not operate any server and does <strong>not</strong> collect,
+      store, share or sell any of your data.</li>
+    <li>Your Gmail data is only exchanged between your computer and Google.</li>
+  </ul>
+
+  <h2>Data the app accesses</h2>
+  <p>After you sign in with Google and grant permission, the app uses the Gmail API
+    (permission <code>https://www.googleapis.com/auth/gmail.modify</code>) to:</p>
+  <ul>
+    <li>read your <strong>Gmail address</strong>, to show which account is connected;</li>
+    <li>read the <strong>headers</strong> of your emails (sender, <code>List-Unsubscribe</code>
+      and <code>List-Unsubscribe-Post</code>) to find senders you can unsubscribe from.
+      The app does not read the body of your emails;</li>
+    <li><strong>send an unsubscribe email</strong>, only when you ask to unsubscribe from a
+      sender that requires it;</li>
+    <li><strong>move emails to the Trash</strong>, only for the senders you select.
+      The app never permanently deletes emails.</li>
+  </ul>
+
+  <h2>How the data is used and stored</h2>
+  <ul>
+    <li>Email headers are processed in memory to build the list of senders and are discarded
+      when you close the app.</li>
+    <li>The sign-in token Google provides is saved only on your computer, in
+      <code>%APPDATA%\GmailPurgeTool</code>, so you don't have to sign in every time.
+      App settings (theme, language, search filter) are saved in the same folder.</li>
+    <li>When you unsubscribe, the app contacts the unsubscribe address chosen by the sender
+      (a web link or an email address), exactly as clicking "Unsubscribe" in Gmail would.</li>
+    <li>No data is sent to the developer or to any third party other than Google and the
+      senders you choose to unsubscribe from.</li>
+  </ul>
+
+  <h2>Google API Services User Data Policy</h2>
+  <p>Gmail Purge Tool's use and transfer of information received from Google APIs adheres to the
+    <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services
+    User Data Policy</a>, including the Limited Use requirements.</p>
+
+  <h2>Revoking access and deleting your data</h2>
+  <ul>
+    <li>Click <strong>Sign out</strong> in the app: access is revoked at Google and the token is
+      deleted from your computer.</li>
+    <li>You can also revoke access at
+      <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
+    <li>To remove everything, delete the folder <code>%APPDATA%\GmailPurgeTool</code>.</li>
+  </ul>
+
+  <h2>Children</h2>
+  <p>The app is not directed to children under 13.</p>
+
+  <h2>Changes</h2>
+  <p>Changes to this policy will be published on this page with a new date.</p>
+
+  <h2>Contact</h2>
+  <p>For questions, open an issue on the <a id="issues2" href="#">GitHub repository</a>
+    or write to the support email shown on the Google sign-in screen.</p>
+
+  <footer><a href="index.html">← Gmail Purge Tool</a></footer>
+</main>
+<script src="links.js"></script>
+</body>
+</html>
